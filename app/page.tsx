@@ -1,4 +1,4 @@
-import { createClient } from "@/lib/supabase/server";
+import { createClient } from "..@/lib/supabase/server";
 import { redirect } from "next/navigation";
 import Login from "./ui/login";
 import Dashboard from "./ui/dashboard";
